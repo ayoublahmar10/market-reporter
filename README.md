@@ -52,7 +52,7 @@ market-reporter/
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/your-username/market-reporter.git
+git clone https://github.com/ayoublahmar10/market-reporter.git
 cd market-reporter
 pip install -r requirements.txt
 ```

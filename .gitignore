@@ -19,4 +19,4 @@ lambda_package.zip
 
 # IDE
 .vscode/
-.claude/
+.claude/settings.local.json
